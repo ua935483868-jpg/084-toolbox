@@ -20,7 +20,11 @@ REPO = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9_.-]{1,100}")
 MAX_PACKAGE = 256 * 1024 * 1024
 # 新发布的默认镜像。自有存储可用 "https://downloads.example.com/{tag}/{filename}"。
 # 已发布版本可直接编辑 updates/manifest.json 的 mirrors，下一次刷新会保留同一包的修改。
-MIRROR_TEMPLATES = ("https://ghfast.top/{url}",)
+MIRROR_TEMPLATES = (
+    "https://gh-proxy.org/{url}",
+    "https://gh.hurl.live/{url}",
+    "https://ghfast.top/{url}",
+)
 
 
 def fetch_releases(repository):
