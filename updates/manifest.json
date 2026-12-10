@@ -11,6 +11,8 @@
       "notes": "设置页已移除「左下角玩家信息栏修复」。\r\n\r\n从 Test57 更新时，在「设置 → 工具箱更新」勾选「接收测试版更新」，下载线路选「镜像优先」，再点「检查更新」和「下载更新」。\r\n\r\n如果曾启用玩家信息栏修复，并希望恢复游戏原版显示，请在更新前用 Test57 的该功能还原。\r\n\r\nSHA-256：`58f82d40e434f166a8fbcf5bcb81d8cf1b94789a72207081222c8e3181cfc448`",
       "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test58/084-Toolbox-Test58.zip",
       "mirrors": [
+        "https://gh-proxy.org/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test58/084-Toolbox-Test58.zip",
+        "https://gh.hurl.live/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test58/084-Toolbox-Test58.zip",
         "https://ghfast.top/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test58/084-Toolbox-Test58.zip"
       ]
     }
