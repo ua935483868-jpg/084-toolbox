@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "repository": "ua935483868-jpg/084-toolbox",
+  "releases": [
+    {
+      "channel": "test",
+      "build": 54,
+      "tag": "Test54",
+      "size": 61447627,
+      "sha256": "eb07e012edfe3f96a404c6413dce4c008039c589292b05b037a4c2eb8d041e7e",
+      "notes": "本版新增工具箱在线更新，保留 Test53 的经验采光进关修复。\r\n\r\n首次使用请下载下方的 `084-Toolbox-Test54.zip`，完整解压后运行 `084工具箱.exe`。要接收后续测试版，请在设置页的更新选项中启用测试版。\r\n\r\n更新包 SHA-256 为 `eb07e012edfe3f96a404c6413dce4c008039c589292b05b037a4c2eb8d041e7e`。",
+      "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test54/084-Toolbox-Test54.zip",
+      "mirrors": [
+        "https://ghfast.top/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test54/084-Toolbox-Test54.zip"
+      ]
+    }
+  ]
+}
