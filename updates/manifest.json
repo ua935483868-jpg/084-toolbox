@@ -4,16 +4,16 @@
   "releases": [
     {
       "channel": "test",
-      "build": 58,
-      "tag": "Test58",
-      "size": 61448928,
-      "sha256": "58f82d40e434f166a8fbcf5bcb81d8cf1b94789a72207081222c8e3181cfc448",
-      "notes": "设置页已移除「左下角玩家信息栏修复」。\r\n\r\n从 Test57 更新时，在「设置 → 工具箱更新」勾选「接收测试版更新」，下载线路选「镜像优先」，再点「检查更新」和「下载更新」。\r\n\r\n如果曾启用玩家信息栏修复，并希望恢复游戏原版显示，请在更新前用 Test57 的该功能还原。\r\n\r\nSHA-256：`58f82d40e434f166a8fbcf5bcb81d8cf1b94789a72207081222c8e3181cfc448`",
-      "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test58/084-Toolbox-Test58.zip",
+      "build": 101,
+      "tag": "Test101",
+      "size": 59545742,
+      "sha256": "237404f943cc79bd340a6a6dacc8e38051afb44b865a711d1f35db630fd53ad1",
+      "notes": "- 状态浮字新增字号调节，适用于自身、队友和敌方。滑杆显示 0% 至 100%，实际为原字号的 30% 至 100%。\r\n- 可选自然上浮或短暂上浮后居中。精简浮字说明，调整部分状态译名。\r\n- 镜头页移除清单导出，保留处理进度。阴雨战场的四个亮度滑杆已对齐。\r\n- 下载线路简化为直连和镜像，新增下载进度、下载量和速度显示。\r\n\r\n首次安装请完整解压 ZIP，运行 `084工具箱.exe`。已有完整版用户可在「设置 → 工具箱更新」勾选「接收测试版更新」后检查更新。调整浮字设置前请先退出游戏。\r\n\r\nSHA-256 `237404f943cc79bd340a6a6dacc8e38051afb44b865a711d1f35db630fd53ad1`",
+      "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test101/084-Toolbox-Test101.zip",
       "mirrors": [
-        "https://gh-proxy.org/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test58/084-Toolbox-Test58.zip",
-        "https://gh.hurl.live/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test58/084-Toolbox-Test58.zip",
-        "https://ghfast.top/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test58/084-Toolbox-Test58.zip"
+        "https://gh-proxy.org/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test101/084-Toolbox-Test101.zip",
+        "https://gh.hurl.live/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test101/084-Toolbox-Test101.zip",
+        "https://ghfast.top/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test101/084-Toolbox-Test101.zip"
       ]
     }
   ]
