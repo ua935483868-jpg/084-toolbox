@@ -14,6 +14,14 @@
         "https://gh-proxy.org/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test104/084-Toolbox-Test104.zip",
         "https://gh.hurl.live/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test104/084-Toolbox-Test104.zip",
         "https://ghfast.top/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test104/084-Toolbox-Test104.zip"
+      ],
+      "deltas": [
+        {
+          "from_build": 103,
+          "size": 116460,
+          "sha256": "33a51b776e9515412b8b1a1f655e3e2b3b4dd15455c6ffebcda4a996ced939b7",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test104/084-Toolbox-Delta103-Test104.zip"
+        }
       ]
     }
   ]
