@@ -109,6 +109,32 @@ def checked_mirrors(urls):
     return list(dict.fromkeys(urls))
 
 
+def delta_entries(repository, tag, build, full_size, assets):
+    """仅列出同一发布下最近十个可用来源。缺失或异常的增量不影响完整更新。"""
+    pattern = re.compile(r"084-Toolbox-Delta([1-9][0-9]{0,8})-" + re.escape(tag) + r"\.zip")
+    groups = {}
+    for asset in assets:
+        name = asset.get("name")
+        match = pattern.fullmatch(name) if isinstance(name, str) else None
+        if match and 103 <= int(match[1]) < build:
+            groups.setdefault(int(match[1]), []).append(asset)
+    result = []
+    for source in sorted(groups, reverse=True):
+        if len(groups[source]) != 1:
+            continue
+        asset = groups[source][0]
+        url = f"https://github.com/{repository}/releases/download/{tag}/{asset['name']}"
+        size, digest = asset.get("size"), asset.get("digest")
+        if (asset.get("state") != "uploaded" or asset.get("browser_download_url") != url
+                or type(size) is not int or not 0 < size < full_size
+                or not isinstance(digest, str) or not re.fullmatch(r"sha256:[0-9a-f]{64}", digest)):
+            continue
+        result.append({"from_build": source, "size": size, "sha256": digest[7:], "url": url})
+        if len(result) == 10:
+            break
+    return result
+
+
 def entry(repository, channel, build, matches, previous):
     if len(matches) != 1:
         raise ValueError(f"{channel} 有多个标签使用编号 {build}")
@@ -131,8 +157,12 @@ def entry(repository, channel, build, matches, previous):
     if previous and (previous["url"], previous["sha256"]) == (url, sha):
         mirrors = previous["mirrors"]
     body = release.get("body") or ""
-    return {"channel": channel, "build": build, "tag": tag, "size": size, "sha256": sha,
+    item = {"channel": channel, "build": build, "tag": tag, "size": size, "sha256": sha,
             "notes": body[:8000], "url": url, "mirrors": checked_mirrors(mirrors)}
+    deltas = delta_entries(repository, tag, build, size, release["assets"])
+    if deltas:
+        item["deltas"] = deltas
+    return item
 
 
 def manifest(repository, releases, previous):
