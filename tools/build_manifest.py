@@ -192,6 +192,8 @@ def manifest(repository, releases, previous):
             if (current["url"], current["size"], current["sha256"]) != (prior["url"], prior["size"], prior["sha256"]):
                 continue
         result.append(current)
+    # 旧版仍需原有标签与文件名校验字段。所有用户只接收构建号最高的一条更新。
+    result = sorted(result, key=lambda item: item["build"], reverse=True)[:1]
     return {"schema": 1, "repository": repository, "releases": result}, errors
 
 
