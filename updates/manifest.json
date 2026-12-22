@@ -4,24 +4,16 @@
   "releases": [
     {
       "channel": "test",
-      "build": 104,
-      "tag": "Test104",
-      "size": 59607179,
-      "sha256": "085f8ad6bc6496c05fd26ec77b8f1c96cf6e2a9547dfe3925803f015d31d2082",
-      "notes": "- 完整版支持增量更新。没有匹配的增量包，或增量校验、重建失败时，会自动下载完整包。\r\n- 镜像模式会自动选择下载线路，支持分段下载、断点续传和实时速度显示。\r\n- 新版正常启动后清理旧版程序和更新临时文件，保留用户设置及游戏原始文件备份。\r\n- 更新页移除了「增量自检」和「线路测速」两个手动测试功能。\r\n\r\n首次安装请下载 `084-Toolbox-Test104.zip`，完整解压后运行 `084工具箱.exe`。已有完整版用户可在「设置 → 工具箱更新」勾选「接收测试版更新」后检查更新。增量包由工具箱自动使用，请勿手动覆盖。",
-      "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test104/084-Toolbox-Test104.zip",
+      "build": 105,
+      "tag": "Test105",
+      "size": 60373212,
+      "sha256": "2e41bbc281a467ab4e7dea18b7593530bf737e3510db2d84e264ebba496b5165",
+      "notes": "",
+      "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test105/084-Toolbox-Test105.zip",
       "mirrors": [
-        "https://gh-proxy.org/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test104/084-Toolbox-Test104.zip",
-        "https://gh.hurl.live/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test104/084-Toolbox-Test104.zip",
-        "https://ghfast.top/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test104/084-Toolbox-Test104.zip"
-      ],
-      "deltas": [
-        {
-          "from_build": 103,
-          "size": 116460,
-          "sha256": "33a51b776e9515412b8b1a1f655e3e2b3b4dd15455c6ffebcda4a996ced939b7",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test104/084-Toolbox-Delta103-Test104.zip"
-        }
+        "https://gh-proxy.org/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test105/084-Toolbox-Test105.zip",
+        "https://gh.hurl.live/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test105/084-Toolbox-Test105.zip",
+        "https://ghfast.top/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Test105/084-Toolbox-Test105.zip"
       ]
     }
   ]
