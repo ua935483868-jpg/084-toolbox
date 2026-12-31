@@ -4,77 +4,77 @@
   "releases": [
     {
       "channel": "stable",
-      "build": 116,
-      "tag": "Build116",
-      "size": 60808922,
-      "sha256": "c549fe7a6d46817c57b7ba427c6965671ef2ec03a7e59ed52e2f8475a7347e43",
-      "notes": "·新增攻击范围预览，现在连线时可查看满足条件的aoe技能攻击范围\r\n·修复了部分bug\r\n·新人格的浮字等周四再适配吧(懒狗)\r\n\r\nbug反馈群：1067902350",
-      "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Build116.zip",
+      "build": 117,
+      "tag": "Build117",
+      "size": 61378082,
+      "sha256": "cdcf5fdca5eae2630675f5bc941415da75c88e9da842a331d8a93237b3078da7",
+      "notes": "·浮字更新了黑玛、酒辛等角色\r\n·修复了几个小问题",
+      "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Build117.zip",
       "mirrors": [
-        "https://gh-proxy.org/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Build116.zip",
-        "https://gh.hurl.live/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Build116.zip",
-        "https://ghfast.top/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Build116.zip"
+        "https://gh-proxy.org/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Build117.zip",
+        "https://gh.hurl.live/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Build117.zip",
+        "https://ghfast.top/https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Build117.zip"
       ],
       "deltas": [
         {
+          "from_build": 116,
+          "size": 713276,
+          "sha256": "7ce3f3d4177985211431592024ad2e4414072d71a699dfde124f184860194e71",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta116-Build117.zip"
+        },
+        {
           "from_build": 115,
-          "size": 123025,
-          "sha256": "a750bdee38e47f60c68fcae31cb4801447831b3a029c001600d8a98b7c85f0a0",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta115-Build116.zip"
+          "size": 723817,
+          "sha256": "dcffedded0cf306b8f943a12c3885ba563616726fb231d9df60287248f500460",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta115-Build117.zip"
         },
         {
           "from_build": 114,
-          "size": 123023,
-          "sha256": "bf80a7f324a1cf2bbb5c57fa2dc0a8a764c525eb2e545c77aea1f2ac06659f67",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta114-Build116.zip"
+          "size": 724008,
+          "sha256": "a5b5e6f0ee0358ee71c42a6afd5dcc7ceb078cfb98ffef0ce27a5b93d90166a1",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta114-Build117.zip"
         },
         {
           "from_build": 113,
-          "size": 131633,
-          "sha256": "72a8b09a811bc82d2a2294ac32c6d85bd7dbf48c0ec6360e57e91b5e94712125",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta113-Build116.zip"
+          "size": 732619,
+          "sha256": "9888eb9ca16973222f189736197b08197d4477418c10793de8359754655ea4b3",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta113-Build117.zip"
         },
         {
           "from_build": 112,
-          "size": 147076,
-          "sha256": "ba1be14035d9fe210cf7214b540baeaebdde354e54ce5dcbc0e75e48a51a8363",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta112-Build116.zip"
+          "size": 746113,
+          "sha256": "a361655bc58e04a13fa4783f4b86796c44fcbe8069422f7751ab5edd4e579a0b",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta112-Build117.zip"
         },
         {
           "from_build": 111,
-          "size": 168209,
-          "sha256": "55dc1321a83654e410e87f8627c8f0881f8596583457e52916a95c0e0cc2b06e",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta111-Build116.zip"
+          "size": 758457,
+          "sha256": "b2e6ebd8228955a8abcaeb8410b9006665f95524679f8bc7929a8803b0659aec",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta111-Build117.zip"
         },
         {
           "from_build": 110,
-          "size": 338421,
-          "sha256": "982033e262e0f9067a12f9206aca2c81f5bc7c2ad60a8237294ccd9a9805a6ed",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta110-Build116.zip"
+          "size": 928664,
+          "sha256": "424acd112298604bda563e307bd327ccd9d552096d137c9dde9e048b79888a28",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta110-Build117.zip"
         },
         {
           "from_build": 109,
-          "size": 346521,
-          "sha256": "2ab09ef26674edd764e80b3f755abe21b7879c4fa17cfd6688f3973966af7403",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta109-Build116.zip"
+          "size": 936760,
+          "sha256": "723d41130978fe3688a4f713e29ad412d48d13d69630358ccd76332b662ff2b9",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta109-Build117.zip"
         },
         {
           "from_build": 108,
-          "size": 373739,
-          "sha256": "c9cabefef4e70d308a1370a93a2a10fa3c45edf2ec4f551be2170ae1439de34e",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta108-Build116.zip"
+          "size": 963975,
+          "sha256": "64c3e74eed107bc0261fdd07e9f5415cdbeca890ca811dae6fc0697005052e7c",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta108-Build117.zip"
         },
         {
           "from_build": 107,
-          "size": 383487,
-          "sha256": "84cf7b7b1748af4a81278b959ac5daadee0b555670f9a53d46db88df8818038a",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta107-Build116.zip"
-        },
-        {
-          "from_build": 106,
-          "size": 586922,
-          "sha256": "e5389bd7032d1ec06408627546b50ad254bde75fa9a9d8a0bf7978993acd8c4b",
-          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build116/084-Toolbox-Delta106-Build116.zip"
+          "size": 973722,
+          "sha256": "965ad0358b9a70027da962285d194ffc442cb630bd5aec069902d7af1fce674a",
+          "url": "https://github.com/ua935483868-jpg/084-toolbox/releases/download/Build117/084-Toolbox-Delta107-Build117.zip"
         }
       ]
     }
